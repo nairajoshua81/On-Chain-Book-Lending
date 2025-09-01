@@ -9,6 +9,16 @@ requirements = []
 path = 'contracts/Bookpass.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.BookReviews]
+path = 'contracts/BookReviews.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.book-reco-engine]
+path = 'contracts/book-reco-engine.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
